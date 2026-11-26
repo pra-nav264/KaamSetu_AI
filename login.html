@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login / Signup - KaamSetu AI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #eef2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3c72;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #2a5298;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        button:hover {
+            background: #1e3c72;
+        }
+
+        .error {
+            color: red;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>🛡️ KaamSetu AI पोर्टल</h2>
+        
+        <form method="POST">
+            <input type="text" name="username" placeholder="यूज़रनेम दर्ज करें" required>
+            <input type="password" name="password" placeholder="पासवर्ड दर्ज करें" required>
+            <select name="role">
+                <option value="Business Owner">मैं एक बिज़नेस मालिक हूँ</option>
+                <option value="Freelancer">मैं एक फ्रीलांसर हूँ</option>
+            </select>
+            <button type="submit" name="action" value="login">लॉगिन करें (Login)</button>
+            <button type="submit" name="action" value="signup" style="background: #28a745;">नया अकाउंट बनाएँ
+                (Signup)</button>
+        </form>
+    </div>
+</body>
+
+</html>
